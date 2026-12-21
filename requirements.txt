@@ -1,0 +1,18 @@
+# notebooks (Kaggle / Colab, GPU for training)
+torch>=2.2
+timm>=1.0
+segmentation-models-pytorch==0.6.0
+albumentations>=2.0
+opencv-python-headless
+scikit-learn
+pandas
+numpy
+matplotlib
+pillow
+pymupdf
+onnx
+onnxruntime>=1.17
+google-genai
+gradio>=5
+python-docx
+fpdf2
