@@ -1,7 +1,7 @@
 # Wheat Rust Vision Assistant
 
 CS-867 Computer Vision semester project, MS Artificial Intelligence, SEECS, NUST (Fall 2026).
-Supervisor: Ms. Hirra Anwar. Course instructor: Dr. Jameel Malik. Student: Marbia Sohail.
+Supervised By: Ms. Hirra Anwar | Course instructor: Dr. Jameel Nawaz Malik | Project By: Marbia Sohail
 
 The project segments wheat rust in field photos and builds an assistant around the segmentation model. Given a photo, it reports whether rust is present, how much of the leaf is infected and where, whether the photo looks like septoria leaf blotch instead, and how reliable the result is. A language model then explains the result and answers questions, using passages from eight agricultural extension documents with checked citations. The final version runs on a normal laptop CPU (ONNX, int8).
 
